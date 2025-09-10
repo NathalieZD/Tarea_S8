@@ -1,0 +1,23 @@
+{
+  "name": "semana8",
+  "version": "1.0.0",
+  "description": "Proyecto Semana 8",
+  "main": "Limpio.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "javascript",
+    "unit testing",
+    "jest",
+    "codigo limpio"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^30.1.2"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}

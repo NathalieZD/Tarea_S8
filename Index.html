@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lista de Gastos Personales</title>
+<link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Gastos Personales</h2>
+    <input type="text" id="descripcion" placeholder="Descripción">
+    <input type="number" id="monto" placeholder="Monto">
+    <select id="tipo">
+        <option value="ingreso">Ingreso</option>
+        <option value="gasto">Gasto</option>
+    </select>
+    <button id="agregarBtn">Agregar</button>
+    <h3>Historial</h3>
+    <ul id="historial"></ul>
+    <div class="total">Total: <span id="total">0</span></div>
+</div>
+
+<script src="Limpio.js"></script>
+</body>
+</html>
